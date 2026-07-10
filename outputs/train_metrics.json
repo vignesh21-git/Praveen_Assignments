@@ -1,0 +1,333 @@
+{
+  "per_field_recall": {
+    "Agreement Value": 0.6,
+    "Agreement Start Date": 0.5,
+    "Agreement End Date": 0.2,
+    "Renewal Notice (Days)": 0.4,
+    "Party One": 0.2,
+    "Party Two": 0.2
+  },
+  "overall_recall": 0.35,
+  "per_file_detail": {
+    "6683127-House-Rental-Contract-GERALDINE-GALINATO-v2-Page-1": {
+      "Agreement Value": {
+        "ground_truth": "6500",
+        "predicted": "6500",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "20.05.2007",
+        "predicted": "20.05.2007",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "20.05.2008",
+        "predicted": "20.05.2008",
+        "matched": true
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "15",
+        "predicted": "",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": "Antonio Levy S. Ingles, Jr. and/or Mary Rose C. Ingles",
+        "predicted": "Antonio Levy S. Ingles, Jr.",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "GERALDINE Q. GALINATO",
+        "predicted": "GERALDINE O. GALINATO",
+        "matched": false
+      }
+    },
+    "6683129-House-Rental-Contract-Geraldine-Galinato-v2": {
+      "Agreement Value": {
+        "ground_truth": "6500",
+        "predicted": "6500",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "20.05.2007",
+        "predicted": "20.05.2007",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "20.05.2008",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "15",
+        "predicted": "",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": "Antonio Levy S. Ingles, Jr. and/or Mary Rose C. Ingles",
+        "predicted": "Antonio Levy S. Ingles. Jr. and/or Mary Rose C. Ingles",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "GERALDINE Q. GALINATO",
+        "predicted": "GERALDINE O. GALINATO",
+        "matched": false
+      }
+    },
+    "18325926-Rental-Agreement-1": {
+      "Agreement Value": {
+        "ground_truth": "4000",
+        "predicted": "4000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "05.12.2008",
+        "predicted": "05.12.2008",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.11.2009",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "90",
+        "predicted": "90",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": "MR.K.Kuttan ",
+        "predicted": "MR.K.Kuttan",
+        "matched": true
+      },
+      "Party Two": {
+        "ground_truth": "P.M. Narayana Namboodri ",
+        "predicted": "Sri. P.M. Narayana Namboodri",
+        "matched": false
+      }
+    },
+    "24158401-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "12000",
+        "predicted": "",
+        "matched": false
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2008",
+        "predicted": "",
+        "matched": false
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.03.2009",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "60",
+        "predicted": "",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": "Hanumaiah ",
+        "predicted": "",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": " Vishal Bhardwaj ",
+        "predicted": "",
+        "matched": false
+      }
+    },
+    "36199312-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "3800",
+        "predicted": "3800",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.05.2010",
+        "predicted": "01.05.2010",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.04.2011",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "30",
+        "predicted": "30",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": "Balaji.R ",
+        "predicted": "Mr. Balaji.R",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "Kartheek R",
+        "predicted": "Mr.Kartheek R",
+        "matched": false
+      }
+    },
+    "44737744-Maddireddy-Bhargava-Reddy-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "3000",
+        "predicted": "9979",
+        "matched": false
+      },
+      "Agreement Start Date": {
+        "ground_truth": "20.09.2010",
+        "predicted": "",
+        "matched": false
+      },
+      "Agreement End Date": {
+        "ground_truth": "19.07.2011",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "",
+        "predicted": "",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": "M.V.V. VIJAYA SHANKAR",
+        "predicted": "M. V, V VI JAY A SHANKAR",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "MADDIREDDY BHARGAVA REDDY",
+        "predicted": "MADDIREDDY BHARGAVA REDDY",
+        "matched": true
+      }
+    },
+    "47854715-RENTAL-AGREEMENT": {
+      "Agreement Value": {
+        "ground_truth": "9000",
+        "predicted": "9000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2010",
+        "predicted": "21.03.2010",
+        "matched": false
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.02.2011",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "60",
+        "predicted": "",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": " P C MATHEW",
+        "predicted": "Mr. P C MATHEW",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": " L GOPINATH ",
+        "predicted": "Mr. L GOPINATH",
+        "matched": false
+      }
+    },
+    "50070534-RENTAL-AGREEMENT": {
+      "Agreement Value": {
+        "ground_truth": "10000",
+        "predicted": "10000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2010 ",
+        "predicted": "01.04.2010",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "30.03.2011",
+        "predicted": "30.03.2011",
+        "matched": true
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "90",
+        "predicted": "90",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": " P. JohnsonRavikumar",
+        "predicted": "P. JohnsonRavikumar",
+        "matched": true
+      },
+      "Party Two": {
+        "ground_truth": "Saravanan BV ",
+        "predicted": "Saravanan BV",
+        "matched": true
+      }
+    },
+    "54770958-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "8000",
+        "predicted": "5500",
+        "matched": false
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2011",
+        "predicted": "20.04.2011",
+        "matched": false
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.03.2012",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "90",
+        "predicted": "60",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": "K. Parthasarathy",
+        "predicted": "Mrs. Asha Ramesh & Mr. Ramesh.K.N.",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "Veerabrahmam Bathini",
+        "predicted": "Mrs. Sadasivuni Deepti & Mr. Sadasivuni Kiran",
+        "matched": false
+      }
+    },
+    "54945838-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "5500",
+        "predicted": "8000",
+        "matched": false
+      },
+      "Agreement Start Date": {
+        "ground_truth": "21.04.2011",
+        "predicted": "01.04.2011",
+        "matched": false
+      },
+      "Agreement End Date": {
+        "ground_truth": "19.02.2012",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "60",
+        "predicted": "90",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": "Asha Ramesh & Ramesh K.N",
+        "predicted": "Prof. K. Parthasarathy",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "Sadasivuni Deepthi & Sadasivuni Kiran",
+        "predicted": "Mr. Veerabrahmam Bathini",
+        "matched": false
+      }
+    }
+  }
+}

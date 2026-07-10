@@ -1,0 +1,141 @@
+{
+  "per_field_recall": {
+    "Agreement Value": 1.0,
+    "Agreement Start Date": 1.0,
+    "Agreement End Date": 0.5,
+    "Renewal Notice (Days)": 0.75,
+    "Party One": 0.5,
+    "Party Two": 0.0
+  },
+  "overall_recall": 0.625,
+  "per_file_detail": {
+    "24158401-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "12000",
+        "predicted": "12000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2008",
+        "predicted": "01.04.2008",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.03.2009",
+        "predicted": "31.03.2009",
+        "matched": true
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "60",
+        "predicted": "60",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": "Hanumaiah ",
+        "predicted": "Sri Hanumaiah",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": " Vishal Bhardwaj ",
+        "predicted": "Sri Vishal Bhardwaj",
+        "matched": false
+      }
+    },
+    "95980236-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "9000",
+        "predicted": "9000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "01.04.2010",
+        "predicted": "01.04.2010",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "31.03.2011",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "30",
+        "predicted": "30",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": " S.Sakunthala",
+        "predicted": "Mrs. S.Sakunthala",
+        "matched": false
+      },
+      "Party Two": {
+        "ground_truth": "V.V.Ravi Kian",
+        "predicted": "V.V Ravi Kian",
+        "matched": false
+      }
+    },
+    "156155545-Rental-Agreement-Kns-Home": {
+      "Agreement Value": {
+        "ground_truth": "12000",
+        "predicted": "12000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "15.12.2012",
+        "predicted": "15.12.2012",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "14.11.2013",
+        "predicted": "",
+        "matched": false
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "30",
+        "predicted": "30",
+        "matched": true
+      },
+      "Party One": {
+        "ground_truth": "V.K.NATARAJ ",
+        "predicted": "V.K.NATARAJ",
+        "matched": true
+      },
+      "Party Two": {
+        "ground_truth": " VYSHNAVI DAIRY SPECIALITIES Private Ltd",
+        "predicted": "SRI VYSHNAVI DAIRY SPECIALITIES Pvt., Ltd.",
+        "matched": false
+      }
+    },
+    "228094620-Rental-Agreement": {
+      "Agreement Value": {
+        "ground_truth": "15000",
+        "predicted": "15000",
+        "matched": true
+      },
+      "Agreement Start Date": {
+        "ground_truth": "07.07.2013",
+        "predicted": "07.07.2013",
+        "matched": true
+      },
+      "Agreement End Date": {
+        "ground_truth": "06.06.2014",
+        "predicted": "06.06.2014",
+        "matched": true
+      },
+      "Renewal Notice (Days)": {
+        "ground_truth": "30",
+        "predicted": "",
+        "matched": false
+      },
+      "Party One": {
+        "ground_truth": " KAPIL MEHROTRA ",
+        "predicted": "KAPIL MEHROTRA",
+        "matched": true
+      },
+      "Party Two": {
+        "ground_truth": ".B.Kishore ",
+        "predicted": "B.Kishore",
+        "matched": false
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# Redundant duplicate of assignment-details.pdf + data/, already tracked unpacked
+Assignment.zip
